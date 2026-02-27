@@ -14,6 +14,8 @@ def run_sql_shell():
     print(f"Connecting to MySQL at {db_host}:{db_port}...")
 
     conn = None
+    # Attempt to connect to MySQL with retries
+        # This is important because the MySQL container might take a few seconds to initialize
     for i in range(30): # Try for 60 seconds
         try:
             conn = mysql.connector.connect(
