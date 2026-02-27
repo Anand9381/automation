@@ -5,6 +5,7 @@ import time
 from mysql.connector import Error
 
 def run_sql_shell():
+    print("CI Test")
     print("Starting App...")
     
     # Defaults
